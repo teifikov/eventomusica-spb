@@ -1,4 +1,4 @@
-# Eventomusica Spb Group
+# Eventomusica
 
 Статический каркас сайта-визитки. Одна страница, без сборки.
 
@@ -14,21 +14,17 @@ python3 -m http.server 8080
 
 ## GitHub Pages
 
-Репозиторий уже создан: `https://github.com/teyfikov/eventomusica-spb`
+Репозиторий уже создан: `https://github.com/teifikov/eventomusica-spb`
 
 ```bash
 cd /home/teyfikov.edem/Documents/eventomusica-spb
-git init
-git add .
-git commit -m "Add Eventomusica Spb Group site"
-git branch -M main
-git remote add origin https://github.com/teyfikov/eventomusica-spb.git
+git remote set-url origin git@github.com:teifikov/eventomusica-spb.git
 git push -u origin main
 ```
 
 Затем: Settings → Pages → Deploy from a branch → `main` / root.
 
-Сайт появится по адресу `https://teyfikov.github.io/eventomusica-spb/`.
+Сайт появится по адресу `https://teifikov.github.io/eventomusica-spb/`.
 
 ## Что ещё подставить
 
